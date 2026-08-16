@@ -13,6 +13,26 @@
 ### Omnikey Ultra T
 ### Zenith Z-150
 ### Zenith ZKB-2
+## MX
+### Keycult 1/60
+### Cherry G80-1800
+### Plyworks Spyder
+### HHKB Studio
+### Carpool
+## Topre/EC
+### Sho66
+### Sho SRX
+### Coolermaster Novatouch
+### HHKB JP Hybrid Snow
+### HHKB Pro 2 (2015)
+### HHKB Pro 2 (2010
+### HHKB Pro 2 Type-S
+### Akbo Hacker KN01
+### Realforce 91u
+## Vintage Inspired
+### Unicomp Mini M
+### Model F Labs F77
+### Adafruit GH60
 
 
 
