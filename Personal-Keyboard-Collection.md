@@ -9,10 +9,12 @@
 ### M0115
 ### M0116
 ### M0116 (Project Lunar)
-## Other Alps
-### Omnikey Ultra T
-### Zenith Z-150
-### Zenith ZKB-2
+## Others
+### Omnikey Ultra T (Alps)
+### Zenith Z-150 (Alps)
+### Zenith ZKB-2 (Alps)
+### Televideo Model 925
+# Modern
 ## MX
 ### Keycult 1/60
 ### Cherry G80-1800
